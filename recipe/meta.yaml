@@ -3,7 +3,7 @@
 
 package:
   name: r-cbctools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 651b926244be298adcaa3ee57b5c7a027a0810053df324e487b576905a174b59
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
